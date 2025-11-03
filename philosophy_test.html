@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тест по философии</title>
+  <style>
+    body {
+      font-family: "Inter", system-ui, sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 40px;
+      color: #111827;
+    }
+    h1 {
+      text-align: center;
+      color: #1f2937;
+    }
+    .question {
+      background: #fff;
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .answers label {
+      display: block;
+      margin-bottom: 8px;
+      cursor: pointer;
+      padding: 6px 10px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+    .answers label:hover {
+      background: #e5e7eb;
+    }
+    button {
+      display: block;
+      margin: 30px auto;
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+    #result {
+      text-align: center;
+      font-size: 20px;
+      margin-top: 30px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <h1>🧠 Тест по философии</h1>
+
+  <form id="quizForm">
+    <div class="question">
+      <p>1. Кто считается основателем философии как рациональной дисциплины?</p>
+      <div class="answers">
+        <label><input type="radio" name="q1" value="C"> Фалес Милетский</label>
+        <label><input type="radio" name="q1" value="A"> Сократ</label>
+        <label><input type="radio" name="q1" value="B"> Платон</label>
+        <label><input type="radio" name="q1" value="D"> Демокрит</label>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>2. Какое из высказываний принадлежит Сократу?</p>
+      <div class="answers">
+        <label><input type="radio" name="q2" value="B"> «Я знаю, что ничего не знаю»</label>
+        <label><input type="radio" name="q2" value="A"> «Человек есть мера всех вещей»</label>
+        <label><input type="radio" name="q2" value="C"> «Быть — значит быть воспринимаемым»</label>
+        <label><input type="radio" name="q2" value="D"> «Cogito, ergo sum»</label>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>3. К какому направлению относится Иммануил Кант?</p>
+      <div class="answers">
+        <label><input type="radio" name="q3" value="C"> Критицизм</label>
+        <label><input type="radio" name="q3" value="A"> Сенсуализм</label>
+        <label><input type="radio" name="q3" value="B"> Рационализм</label>
+        <label><input type="radio" name="q3" value="D"> Эмпиризм</label>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>4. Кто является автором труда «Бытие и время»?</p>
+      <div class="answers">
+        <label><input type="radio" name="q4" value="B"> Мартин Хайдеггер</label>
+        <label><input type="radio" name="q4" value="A"> Фридрих Ницше</label>
+        <label><input type="radio" name="q4" value="C"> Карл Ясперс</label>
+        <label><input type="radio" name="q4" value="D"> Жан-Поль Сартр</label>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>5. Какое понятие является центральным у Аристотеля?</p>
+      <div class="answers">
+        <label><input type="radio" name="q5" value="B"> Субстанция</label>
+        <label><input type="radio" name="q5" value="A"> Эйдос</label>
+        <label><input type="radio" name="q5" value="C"> Абсолют</label>
+        <label><input type="radio" name="q5" value="D"> Воля к власти</label>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>6. Кто сказал: «Бог мёртв»?</p>
+      <div class="answers">
+        <label><input type="radio" name="q6" value="C"> Ницше</label>
+        <label><input type="radio" name="q6" value="A"> Гегель</label>
+        <label><input type="radio" name="q6" value="B"> Маркс</label>
+        <label><input type="radio" name="q6" value="D"> Камю</label>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>7. Основная идея материализма:</p>
+      <div class="answers">
+        <label><input type="radio" name="q7" value="C"> Материя первична, сознание — её отражение</label>
+        <label><input type="radio" name="q7" value="A"> Всё существует независимо от материи</label>
+        <label><input type="radio" name="q7" value="B"> Сознание первично, материя вторична</label>
+        <label><input type="radio" name="q7" value="D"> Всё предопределено Богом</label>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>8. Какое направление связано с поиском смысла человеческого существования?</p>
+      <div class="answers">
+        <label><input type="radio" name="q8" value="B"> Экзистенциализм</label>
+        <label><input type="radio" name="q8" value="A"> Рационализм</label>
+        <label><input type="radio" name="q8" value="C"> Стоицизм</label>
+        <label><input type="radio" name="q8" value="D"> Скептицизм</label>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>9. Кто разработал диалектический метод в философии?</p>
+      <div class="answers">
+        <label><input type="radio" name="q9" value="B"> Гегель</label>
+        <label><input type="radio" name="q9" value="A"> Платон</label>
+        <label><input type="radio" name="q9" value="C"> Спиноза</label>
+        <label><input type="radio" name="q9" value="D"> Локк</label>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>10. Что является предметом философии?</p>
+      <div class="answers">
+        <label><input type="radio" name="q10" value="C"> Общие законы бытия, сознания и познания</label>
+        <label><input type="radio" name="q10" value="A"> Только религия</label>
+        <label><input type="radio" name="q10" value="B"> Только политика</label>
+        <label><input type="radio" name="q10" value="D"> Частные науки</label>
+      </div>
+    </div>
+
+    <button type="button" onclick="checkAnswers()">Проверить результаты</button>
+  </form>
+
+  <div id="result"></div>
+
+  <script>
+    function checkAnswers() {
+      const correct = {
+        q1: "C", q2: "B", q3: "C", q4: "B", q5: "B",
+        q6: "C", q7: "C", q8: "B", q9: "B", q10: "C"
+      };
+      let score = 0;
+      const form = document.getElementById('quizForm');
+      for (let key in correct) {
+        const answer = form.querySelector(`input[name="${key}"]:checked`);
+        if (answer && answer.value === correct[key]) score++;
+      }
+      const result = document.getElementById('result');
+      result.textContent = `Ваш результат: ${score} из 10`;
+      result.style.color = score >= 7 ? "#059669" : "#dc2626";
+    }
+  </script>
+</body>
+</html>
